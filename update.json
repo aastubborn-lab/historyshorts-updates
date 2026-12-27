@@ -1,9 +1,9 @@
 {
-  "version": "0",
-  "url": "",
-  "sha256": "",
-  "sig": "",
-  "notes": "",
-  "apk_version": "0",
-  "apk_url": ""
+ "version": "1.6",
+ "url": "https://github.com/aastubborn-lab/historyshorts-updates/releases/latest/download/HistoryShorts_Update.exe",
+ "notes": "",
+ "sha256": "4a219679bb9b1d1f52a880ab9d7cac6bb6f9dedee188ac068b6f1ffdf644f061",
+ "sig": "3f773c9c2c9ad91a3b3f6ac68696c16eb33ad4db03190031f01505abf96de25048a3e29f0d85d8408d71a227b1d7baebed4bae35aa061ea87f24d868e18414449340fd0fd99e7eb35b8496f16a32e81f33ec81cb799c476e709b6236ea523dc13dc301441e0168f8722fa7695eaadb7c8e789a99e16335f1a0d10595dd58846ab3820c05fd94554ba1e1a6048a368dc441654c54e99190a704fc29b083f1769fa32fc5bc7377edcd0bc6ce4c0fb6f2b5ec53efe2dabae0d1485fd0d2205f3634da81f25f601a19c581d0c9573fecc568214f701df227a38ca10ae1f7b2f122b73fb32aa6e62878d13056a80c442785c0d4b44dd4ee34c2bbbedbb611cf59a4be",
+ "apk_version": "2.0.0",
+ "apk_url": "https://github.com/aastubborn-lab/historyshorts-updates/releases/latest/download/HistoryShorts.apk"
 }
